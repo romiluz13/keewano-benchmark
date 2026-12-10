@@ -1,0 +1,516 @@
+{
+ "active_visitors": {
+  "umami": "getActiveVisitors.ts",
+  "kind": "sql",
+  "query": "SELECT count(DISTINCT user_id) AS visitors FROM events WHERE event_datetime >= '2026-03-31 21:00:00'",
+  "ok": true,
+  "rows": [
+   [
+    67
+   ]
+  ],
+  "wall_ms": 39,
+  "cpu_ms": 10
+ },
+ "date_range": {
+  "umami": "getWebsiteDateRange.ts",
+  "kind": "sql",
+  "query": "SELECT min(event_datetime) AS s, max(event_datetime) AS e FROM events",
+  "ok": true,
+  "rows": [
+   [
+    1767218416,
+    1774994503
+   ]
+  ],
+  "wall_ms": 43,
+  "cpu_ms": 7
+ },
+ "pageviews_visitors": {
+  "umami": "getWebsiteStats.ts (pageviews, visitors)",
+  "kind": "sql",
+  "query": "SELECT count(\"Scene Loaded\") AS pageviews, count(DISTINCT user_id) AS visitors FROM events",
+  "ok": true,
+  "rows": [
+   [
+    524252,
+    8003
+   ]
+  ],
+  "wall_ms": 36,
+  "cpu_ms": 5
+ },
+ "visits_bounces_time": {
+  "umami": "getWebsiteStats.ts (visits, bounces, totaltime)",
+  "kind": "lua",
+  "query": "partial = { visits = 0, bounces = 0, totaltime = 0 }\noutput = {}\nlocal VIEW = kdb.resolve_event_id(\"Scene Loaded\")\nfunction process_user(user, events)\n  local s = 0\n  while s < events.count do\n    local e = events:find_next_gap_in_time(s + 1, 1800, events.count)\n    local v = events:find_next(s, VIEW, e)\n    local n = 0\n    local first = 0\n    local last = 0\n    while v < e do\n      n = n + 1\n      if n == 1 then first = events[v].timestamp end\n      last = events[v].timestamp\n      v = events:find_next(v + 1, VIEW, e)\n    end\n    if n > 0 then\n      partial.visits = partial.visits + 1\n      if n == 1 then partial.bounces = partial.bounces + 1 end\n      partial.totaltime = partial.totaltime + (last - first)\n    end\n    s = e\n  end\nend\nfunction reduce(partials)\n  local a, b, c = 0, 0, 0\n  for _, p in ipairs(partials) do a = a + p.visits b = b + p.bounces c = c + p.totaltime end\n  output.visits = a output.bounces = b output.totaltime = c\nend\n",
+  "ok": true,
+  "rows": {
+   "bounces": 24258,
+   "totaltime": 10145068,
+   "visits": 146886
+  },
+  "wall_ms": 69,
+  "cpu_ms": 500
+ },
+ "top_pages": {
+  "umami": "getPageviewMetrics (top pages)",
+  "kind": "sql",
+  "query": "SELECT \"Scene Loaded\" AS x, count(\"Scene Loaded\") AS y FROM events GROUP BY x ORDER BY y DESC LIMIT 8",
+  "ok": true,
+  "rows": [
+   [
+    "item_1757",
+    149
+   ],
+   [
+    "item_4057",
+    143
+   ],
+   [
+    "item_2465",
+    142
+   ],
+   [
+    "item_783",
+    141
+   ],
+   [
+    "item_4947",
+    141
+   ],
+   [
+    "item_2063",
+    141
+   ],
+   [
+    "item_2401",
+    140
+   ],
+   [
+    "item_1849",
+    140
+   ]
+  ],
+  "wall_ms": 49,
+  "cpu_ms": 38
+ },
+ "top_events": {
+  "umami": "events/getEventMetrics.ts",
+  "kind": "sql",
+  "query": "SELECT \"Button Click\" AS x, count(\"Button Click\") AS y FROM events GROUP BY x ORDER BY y DESC LIMIT 5",
+  "ok": true,
+  "rows": [
+   [
+    "add_to_cart",
+    52647
+   ],
+   [
+    "checkout_start",
+    31612
+   ],
+   [
+    "view",
+    1
+   ]
+  ],
+  "wall_ms": 39,
+  "cpu_ms": 9
+ },
+ "by_platform": {
+  "umami": "getSessionMetrics (device/os breakdown)",
+  "kind": "sql",
+  "query": "SELECT \"Platform\" AS x, count(DISTINCT user_id) AS y FROM events GROUP BY x ORDER BY y DESC",
+  "ok": true,
+  "rows": [
+   [
+    "android",
+    2699
+   ],
+   [
+    "web",
+    2670
+   ],
+   [
+    "ios",
+    2632
+   ]
+  ],
+  "wall_ms": 37,
+  "cpu_ms": 5
+ },
+ "series_day": {
+  "umami": "getWebsiteEventStats (day series)",
+  "kind": "sql",
+  "query": "SELECT date_trunc('day', event_datetime) AS t, count(\"Scene Loaded\") AS y FROM events GROUP BY t ORDER BY t LIMIT 200",
+  "ok": true,
+  "rows": [
+   [
+    1767139200,
+    503
+   ],
+   [
+    1767225600,
+    5948
+   ],
+   [
+    1767312000,
+    5807
+   ],
+   [
+    1767398400,
+    5824
+   ],
+   [
+    1767484800,
+    5600
+   ],
+   [
+    1767571200,
+    5697
+   ],
+   [
+    1767657600,
+    5598
+   ],
+   [
+    1767744000,
+    5734
+   ],
+   [
+    1767830400,
+    5747
+   ],
+   [
+    1767916800,
+    6082
+   ],
+   [
+    1768003200,
+    5967
+   ],
+   [
+    1768089600,
+    5734
+   ],
+   [
+    1768176000,
+    5840
+   ],
+   [
+    1768262400,
+    6011
+   ],
+   [
+    1768348800,
+    5848
+   ],
+   [
+    1768435200,
+    5534
+   ],
+   [
+    1768521600,
+    5602
+   ],
+   [
+    1768608000,
+    5641
+   ],
+   [
+    1768694400,
+    5959
+   ],
+   [
+    1768780800,
+    5799
+   ],
+   [
+    1768867200,
+    5905
+   ],
+   [
+    1768953600,
+    6035
+   ],
+   [
+    1769040000,
+    5746
+   ],
+   [
+    1769126400,
+    5951
+   ],
+   [
+    1769212800,
+    5910
+   ],
+   [
+    1769299200,
+    5888
+   ],
+   [
+    1769385600,
+    5847
+   ],
+   [
+    1769472000,
+    6238
+   ],
+   [
+    1769558400,
+    5940
+   ],
+   [
+    1769644800,
+    5991
+   ],
+   [
+    1769731200,
+    5984
+   ],
+   [
+    1769817600,
+    5978
+   ],
+   [
+    1769904000,
+    5812
+   ],
+   [
+    1769990400,
+    5774
+   ],
+   [
+    1770076800,
+    5836
+   ],
+   [
+    1770163200,
+    5828
+   ],
+   [
+    1770249600,
+    6056
+   ],
+   [
+    1770336000,
+    5574
+   ],
+   [
+    1770422400,
+    5701
+   ],
+   [
+    1770508800,
+    5892
+   ],
+   [
+    1770595200,
+    5990
+   ],
+   [
+    1770681600,
+    5828
+   ],
+   [
+    1770768000,
+    5747
+   ],
+   [
+    1770854400,
+    5829
+   ],
+   [
+    1770940800,
+    5838
+   ],
+   [
+    1771027200,
+    5762
+   ],
+   [
+    1771113600,
+    5731
+   ],
+   [
+    1771200000,
+    5806
+   ],
+   [
+    1771286400,
+    5785
+   ],
+   [
+    1771372800,
+    6329
+   ],
+   [
+    1771459200,
+    5627
+   ],
+   [
+    1771545600,
+    5813
+   ],
+   [
+    1771632000,
+    6101
+   ],
+   [
+    1771718400,
+    5685
+   ],
+   [
+    1771804800,
+    5794
+   ],
+   [
+    1771891200,
+    5981
+   ],
+   [
+    1771977600,
+    6058
+   ],
+   [
+    1772064000,
+    5614
+   ],
+   [
+    1772150400,
+    5782
+   ],
+   [
+    1772236800,
+    5701
+   ],
+   [
+    1772323200,
+    5686
+   ],
+   [
+    1772409600,
+    5755
+   ],
+   [
+    1772496000,
+    6167
+   ],
+   [
+    1772582400,
+    5788
+   ],
+   [
+    1772668800,
+    5924
+   ],
+   [
+    1772755200,
+    5740
+   ],
+   [
+    1772841600,
+    5849
+   ],
+   [
+    1772928000,
+    5846
+   ],
+   [
+    1773014400,
+    5847
+   ],
+   [
+    1773100800,
+    5734
+   ],
+   [
+    1773187200,
+    5610
+   ],
+   [
+    1773273600,
+    5839
+   ],
+   [
+    1773360000,
+    5832
+   ],
+   [
+    1773446400,
+    5911
+   ],
+   [
+    1773532800,
+    5755
+   ],
+   [
+    1773619200,
+    5628
+   ],
+   [
+    1773705600,
+    5652
+   ],
+   [
+    1773792000,
+    5839
+   ],
+   [
+    1773878400,
+    5791
+   ],
+   [
+    1773964800,
+    6014
+   ],
+   [
+    1774051200,
+    5909
+   ],
+   [
+    1774137600,
+    5782
+   ],
+   [
+    1774224000,
+    5660
+   ],
+   [
+    1774310400,
+    5674
+   ],
+   [
+    1774396800,
+    5698
+   ],
+   [
+    1774483200,
+    5644
+   ],
+   [
+    1774569600,
+    5832
+   ],
+   [
+    1774656000,
+    5737
+   ],
+   [
+    1774742400,
+    5719
+   ],
+   [
+    1774828800,
+    5849
+   ],
+   [
+    1774915200,
+    5379
+   ]
+  ],
+  "wall_ms": 39,
+  "cpu_ms": 11
+ }
+}
