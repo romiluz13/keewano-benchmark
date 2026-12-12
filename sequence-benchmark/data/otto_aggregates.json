@@ -1,0 +1,69 @@
+{
+ "source": "OTTO cohort100k aggregates ONLY (no record-level data)",
+ "sessions": 100000,
+ "len_buckets": {
+  "2": 8424,
+  "3": 6226,
+  "5": 9036,
+  "8": 8988,
+  "13": 9757,
+  "21": 10216,
+  "34": 10088,
+  "55": 9718,
+  "89": 9026,
+  "144": 7739,
+  "233": 6067,
+  "377": 3932,
+  "500": 783
+ },
+ "gap_buckets_sec": {
+  "1": 86205,
+  "2": 53842,
+  "5": 199459,
+  "10": 378182,
+  "30": 1251773,
+  "60": 925707,
+  "300": 1055340,
+  "900": 168253,
+  "3600": 124681,
+  "10800": 119764,
+  "10801": 764447
+ },
+ "type_mix": {
+  "clicks": 4770172,
+  "carts": 364579,
+  "orders": 92902
+ },
+ "first_type": {
+  "clicks": 99052,
+  "carts": 607,
+  "orders": 341
+ },
+ "last_type": {
+  "clicks": 93437,
+  "carts": 3981,
+  "orders": 2582
+ },
+ "transitions": {
+  "clicks": {
+   "clicks": 4329948,
+   "carts": 324727,
+   "orders": 22060
+  },
+  "carts": {
+   "carts": 37998,
+   "orders": 29740,
+   "clicks": 292860
+  },
+  "orders": {
+   "orders": 40761,
+   "clicks": 48312,
+   "carts": 1247
+  }
+ },
+ "cart_sessions": 46300,
+ "cart_then_order": 22827,
+ "abandoned": 23473,
+ "tie_sessions": 15389,
+ "tie_pairs": 53722
+}

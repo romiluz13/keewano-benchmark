@@ -1,0 +1,51 @@
+{
+ "label": "procedural blindness; first-pass native-query authoring only; NOT the scored result",
+ "task_A": {
+  "keewano": {
+   "scored": 95,
+   "excluded": 0,
+   "order_between": 6
+  },
+  "clickhouse": {
+   "scored": 95,
+   "excluded": 0,
+   "order_between": 6
+  }
+ },
+ "task_B": {
+  "keewano": {
+   "1-2": 20,
+   "3-5": 38,
+   "6-10": 21,
+   "11+": 94,
+   "excluded": 27
+  },
+  "clickhouse": {
+   "1-2": 20,
+   "3-5": 38,
+   "6-10": 21,
+   "11+": 94,
+   "excluded": 27
+  }
+ },
+ "agreement": "IDENTICAL on every key of both tasks (agreement between engines; the frozen oracle arbitrates correctness)",
+ "accounting": {
+  "keewano_protocol_requests": 3,
+  "keewano_tool_calls_quota_counted": 1,
+  "keewano_breakdown": "1 initialize + 1 notifications/initialized + 1 run_script_query",
+  "ch_statements": 2,
+  "ch_ms": [
+   347.1,
+   86.4
+  ],
+  "asymmetry_disclosed": "Keewano = one script returning both answers + transport setup; CH = two local statements",
+  "retries": 0,
+  "limits_or_challenges": 0,
+  "errors": 0
+ },
+ "submission_hashes": {
+  "kw_submission.lua sha256": "8bb1a5f6f16e1601a76a932916b69bd1e3fc64478667b1083a9f6fbd3244a119",
+  "ch_A.sql sha256": "ac5683077446364cb310554548871077b14e64a4eb588710d3189cf350b8d324",
+  "ch_B.sql sha256": "a82786b53ac9ff9201fa253e03fcebc0f07df05523509664e21d825cff518e4c"
+ }
+}

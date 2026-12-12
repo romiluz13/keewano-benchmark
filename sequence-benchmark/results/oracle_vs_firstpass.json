@@ -1,0 +1,32 @@
+{
+ "N2": {
+  "gold": {
+   "scored": 95,
+   "excluded": 0,
+   "order_between": 6
+  },
+  "first_pass_both_sides": {
+   "scored": 95,
+   "excluded": 0,
+   "order_between": 6
+  },
+  "MATCH": true
+ },
+ "N3": {
+  "gold": {
+   "11+": 94,
+   "1-2": 20,
+   "6-10": 21,
+   "3-5": 38,
+   "excluded": 27
+  },
+  "first_pass_both_sides": {
+   "1-2": 20,
+   "3-5": 38,
+   "6-10": 21,
+   "11+": 94,
+   "excluded": 27
+  },
+  "MATCH": true
+ }
+}

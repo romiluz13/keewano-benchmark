@@ -1,0 +1,29 @@
+{
+ "N1": {
+  "users_with_gap": 161,
+  "largest_gap": {
+   "before_first_cart": 36,
+   "after_last_cart": 87,
+   "no_cart": 38
+  }
+ },
+ "N2": {
+  "scored": 95,
+  "excluded": 0,
+  "order_between": 6
+ },
+ "N3": {
+  "11+": 94,
+  "1-2": 20,
+  "6-10": 21,
+  "3-5": 38,
+  "excluded": 27
+ },
+ "N4": {
+  "ge3600": 91,
+  "lt300": 25,
+  "300-899": 12,
+  "900-3599": 4,
+  "excluded": 0
+ }
+}
