@@ -1,0 +1,1 @@
+SELECT sum(CASE WHEN type = 'clicks' THEN 1 ELSE 0 END) AS a, sum(CASE WHEN type = 'carts' THEN 1 ELSE 0 END) AS b, sum(CASE WHEN type = 'orders' THEN 1 ELSE 0 END) AS c FROM stress_events WHERE type IN ('clicks','carts','orders')
