@@ -1,0 +1,1 @@
+SELECT count(*) AS v FROM (SELECT type, lag(type,1) OVER (PARTITION BY session ORDER BY pos) AS prior FROM stress_events WHERE type IN ('clicks','carts','orders') AND session BETWEEN 2000001 AND 2000200) AS pairs WHERE prior = 'clicks' AND type = 'carts'
