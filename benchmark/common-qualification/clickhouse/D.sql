@@ -1,0 +1,1 @@
+SELECT count(*) AS a, count(CASE WHEN first_cart < last_order THEN 1 END) AS b FROM (SELECT session, min(CASE WHEN type = 'carts' THEN pos END) AS first_cart, max(CASE WHEN type = 'orders' THEN pos END) AS last_order FROM stress_events WHERE type IN ('clicks','carts','orders') GROUP BY session) AS spans
