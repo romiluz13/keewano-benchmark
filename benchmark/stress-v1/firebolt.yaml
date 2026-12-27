@@ -1,0 +1,8 @@
+schema_version: "1.0"
+endpoints:
+  unix_socket_only: true
+execution:
+  enable_distributed_shuffle: false
+  io_uring: off
+engine:
+  max_server_memory_usage: 1200000000B

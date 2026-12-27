@@ -1,0 +1,21 @@
+<clickhouse>
+  <logger><level>warning</level><console>1</console></logger>
+  <listen_host>127.0.0.1</listen_host><http_port>18123</http_port>
+  <path>/tmp/stress-v1/ch/</path>
+  <tmp_path>/tmp/stress-v1/ch/tmp/</tmp_path>
+  <user_files_path>/tmp/stress-v1/ch/user_files/</user_files_path>
+  <background_pool_size>8</background_pool_size>
+  <background_schedule_pool_size>8</background_schedule_pool_size>
+  <background_buffer_flush_schedule_pool_size>4</background_buffer_flush_schedule_pool_size>
+  <background_message_broker_schedule_pool_size>4</background_message_broker_schedule_pool_size>
+  <background_distributed_schedule_pool_size>4</background_distributed_schedule_pool_size>
+  <background_move_pool_size>4</background_move_pool_size>
+  <background_fetches_pool_size>4</background_fetches_pool_size>
+  <max_server_memory_usage>1200000000</max_server_memory_usage>
+  <mark_cache_size>67108864</mark_cache_size>
+  <profiles><default><max_threads>2</max_threads><max_memory_usage>800000000</max_memory_usage><use_query_cache>0</use_query_cache></default></profiles>
+  <users><default><password></password><networks><ip>127.0.0.1</ip></networks><profile>default</profile><quota>default</quota></default></users>
+  <quotas><default><interval><duration>3600</duration><queries>0</queries></interval></default></quotas>
+  <merge_tree><number_of_free_entries_in_pool_to_execute_mutation>4</number_of_free_entries_in_pool_to_execute_mutation><number_of_free_entries_in_pool_to_execute_optimize_entire_partition>4</number_of_free_entries_in_pool_to_execute_optimize_entire_partition></merge_tree>
+  <timezone>UTC</timezone>
+</clickhouse>
