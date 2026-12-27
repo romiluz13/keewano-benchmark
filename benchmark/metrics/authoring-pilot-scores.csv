@@ -1,0 +1,73 @@
+technology,task,outcome,failure_class
+ClickHouse,01,exact,
+ClickHouse,02,exact,
+ClickHouse,03,exact,
+ClickHouse,04,exact,
+ClickHouse,05,exact,
+ClickHouse,06,exact,
+ClickHouse,07,exact,
+ClickHouse,08,exact,
+ClickHouse,09,exact,
+ClickHouse,10,exact,
+ClickHouse,11,exact,
+ClickHouse,12,exact,
+ClickHouse,13,exact,
+ClickHouse,14,exact,
+ClickHouse,15,exact,
+ClickHouse,16,exact,
+ClickHouse,17,exact,
+ClickHouse,18,exact,
+ClickHouse,19,exact,
+ClickHouse,20,exact,
+ClickHouse,21,exact,
+ClickHouse,22,exact,
+ClickHouse,23,exact,
+ClickHouse,24,exact,
+Firebolt Core,01,exact,
+Firebolt Core,02,exact,
+Firebolt Core,03,exact,
+Firebolt Core,04,exact,
+Firebolt Core,05,exact,
+Firebolt Core,06,exact,
+Firebolt Core,07,exact,
+Firebolt Core,08,exact,
+Firebolt Core,09,exact,
+Firebolt Core,10,exact,
+Firebolt Core,11,exact,
+Firebolt Core,12,exact,
+Firebolt Core,13,exact,
+Firebolt Core,14,exact,
+Firebolt Core,15,exact,
+Firebolt Core,16,exact,
+Firebolt Core,17,exact,
+Firebolt Core,18,exact,
+Firebolt Core,19,exact,
+Firebolt Core,20,exact,
+Firebolt Core,21,exact,
+Firebolt Core,22,exact,
+Firebolt Core,23,exact,
+Firebolt Core,24,exact,
+Keewano,01,compiler_rejection,same_helper_partial_state_access
+Keewano,02,compiler_rejection,same_helper_partial_state_access
+Keewano,03,compiler_rejection,same_helper_partial_state_access
+Keewano,04,compiler_rejection,same_helper_partial_state_access
+Keewano,05,compiler_rejection,same_helper_partial_state_access
+Keewano,06,compiler_rejection,same_helper_partial_state_access
+Keewano,07,compiler_rejection,same_helper_partial_state_access
+Keewano,08,compiler_rejection,same_helper_partial_state_access
+Keewano,09,compiler_rejection,same_helper_partial_state_access
+Keewano,10,compiler_rejection,same_helper_partial_state_access
+Keewano,11,compiler_rejection,same_helper_partial_state_access
+Keewano,12,compiler_rejection,same_helper_partial_state_access
+Keewano,13,compiler_rejection,same_helper_partial_state_access
+Keewano,14,compiler_rejection,same_helper_partial_state_access
+Keewano,15,compiler_rejection,same_helper_partial_state_access
+Keewano,16,compiler_rejection,same_helper_partial_state_access
+Keewano,17,compiler_rejection,same_helper_partial_state_access
+Keewano,18,compiler_rejection,same_helper_partial_state_access
+Keewano,19,compiler_rejection,same_helper_partial_state_access
+Keewano,20,compiler_rejection,same_helper_partial_state_access
+Keewano,21,compiler_rejection,same_helper_partial_state_access
+Keewano,22,compiler_rejection,same_helper_partial_state_access
+Keewano,23,compiler_rejection,same_helper_partial_state_access
+Keewano,24,compiler_rejection,same_helper_partial_state_access

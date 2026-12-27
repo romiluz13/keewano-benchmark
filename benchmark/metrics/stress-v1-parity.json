@@ -1,0 +1,12 @@
+{
+  "clickhouse": {
+    "rows": 10000000,
+    "sessions": 184729,
+    "sha256": "29f9e6ec16451ea5b43f881108fc935a6f6d59f68ab4bb416e01b17d1fe471e4"
+  },
+  "firebolt-query": {
+    "rows": 10000000,
+    "sessions": 184729,
+    "sha256": "29f9e6ec16451ea5b43f881108fc935a6f6d59f68ab4bb416e01b17d1fe471e4"
+  }
+}

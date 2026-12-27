@@ -1,0 +1,14 @@
+{
+  "clickhouse": {
+    "http_code": 200,
+    "seconds_from_outer_monotonic_start_to_first_exact_count": 2.118206,
+    "size_upload": 291047081,
+    "time_total": 1.84388
+  },
+  "firebolt": {
+    "failure_class": "engine_out_of_memory_reported_1_07_gib",
+    "http_code": 500,
+    "size_upload": 291047579,
+    "time_total": 1.940728
+  }
+}

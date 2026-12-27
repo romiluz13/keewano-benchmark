@@ -1,0 +1,264 @@
+{
+  "clickhouse": {
+    "global_rows": 200000000,
+    "shards": [
+      {
+        "first": 2000001,
+        "last": 2184728,
+        "rows": 9999833,
+        "sha256": "167a0930bc98d4c93db9dab0c52732eb663a394356dd7025fc0ca162a97126c4"
+      },
+      {
+        "first": 2184729,
+        "last": 2370269,
+        "rows": 9999992,
+        "sha256": "72707b833f5aa02386f4266b05783f46b2a3ee17c6b5840c0b3da1414631b88f"
+      },
+      {
+        "first": 2370270,
+        "last": 2555170,
+        "rows": 9999959,
+        "sha256": "bd48845490e482778a6ff0e4b2f2467d65d4f042b5e331aac501ed25714ab6a7"
+      },
+      {
+        "first": 2555171,
+        "last": 2740588,
+        "rows": 9999982,
+        "sha256": "08ec30b1ee2d300a8436e88c77ef1e8a354a2609b2de6f0741477d1c38ce6fc1"
+      },
+      {
+        "first": 2740589,
+        "last": 2926286,
+        "rows": 9999864,
+        "sha256": "f2a76e4db83334b8ba3fe73c1c4eae2f0170644179c9ca2f0066e8b50ff5fcbc"
+      },
+      {
+        "first": 2926287,
+        "last": 3111094,
+        "rows": 9999622,
+        "sha256": "4e9d4d53ff6f06a506e57906dcdc4b786a3e7e050b6dbf32a8b4276510d65cf3"
+      },
+      {
+        "first": 3111095,
+        "last": 3296626,
+        "rows": 9999968,
+        "sha256": "f730f25af020c58ceaa97381391a0b605847c97375793fa9d1ff71ab96ef3df0"
+      },
+      {
+        "first": 3296627,
+        "last": 3481842,
+        "rows": 9999901,
+        "sha256": "8b875a86695458c09e9762a19b4f300865f531e23776f6b1a4a05d20aff3f655"
+      },
+      {
+        "first": 3481843,
+        "last": 3666608,
+        "rows": 9999977,
+        "sha256": "599711b6d37a9664d504d66f6d12f8fcbd1acb5bf8a54182067f83ad1390a00c"
+      },
+      {
+        "first": 3666609,
+        "last": 3852152,
+        "rows": 9999966,
+        "sha256": "b9ebedf4390814b57f1e35dd44249ddb6266ca35132fdbe2d9ec4f7d899eec23"
+      },
+      {
+        "first": 3852153,
+        "last": 4037107,
+        "rows": 9999941,
+        "sha256": "af77024dee8e9cc5e9b07293f73a9b0ec9b6c6a5260b30e7871fb38c7fcfa82c"
+      },
+      {
+        "first": 4037108,
+        "last": 4221670,
+        "rows": 9999899,
+        "sha256": "05077658f964386c50badbe2fe0aa4cf6c1a0f1d878e1dbab1996b217e731e7a"
+      },
+      {
+        "first": 4221671,
+        "last": 4406323,
+        "rows": 9999997,
+        "sha256": "ea5bb18ec98c6de2323b2d3ed263cbfbce2d809bc4d837183748539baa03f8f9"
+      },
+      {
+        "first": 4406324,
+        "last": 4590308,
+        "rows": 9999948,
+        "sha256": "32b55f3f4467c26d20f4d4358d1c70e1d6ed214dfa9fd75b91ba86460dfbf8ee"
+      },
+      {
+        "first": 4590309,
+        "last": 4775542,
+        "rows": 9999973,
+        "sha256": "3dc03389e7270f2e6b4b800ec09470b4ae7a4826d3132f0d9b533a6afa06d23a"
+      },
+      {
+        "first": 4775543,
+        "last": 4959702,
+        "rows": 9999877,
+        "sha256": "e1b7111f5705d9c696b9f0998a19da538ae1d418bb13108f497f3897443926c0"
+      },
+      {
+        "first": 4959703,
+        "last": 5145991,
+        "rows": 9999979,
+        "sha256": "1c4111233942c3cf5b1613862b9f468af9bfa7807db086e5fe00d718902d3cb8"
+      },
+      {
+        "first": 5145992,
+        "last": 5331551,
+        "rows": 9999979,
+        "sha256": "198d8b47fd048afa990dcab8d41c9c33e2725bbf8e1cd4844a9aa2746018f00b"
+      },
+      {
+        "first": 5331552,
+        "last": 5516210,
+        "rows": 9999999,
+        "sha256": "b75b73dfddaf31f5d8c242f35db9671644428cfa9a64a01405e3d7c60cbd028b"
+      },
+      {
+        "first": 5516211,
+        "last": 5701837,
+        "rows": 9999936,
+        "sha256": "a94af0cc6d902cec1ed57db0f007e4cfc524caf5106dfa6ad364662b21c8d394"
+      },
+      {
+        "first": 5701838,
+        "last": 5701853,
+        "rows": 1408,
+        "sha256": "2a92ba957a95714bccc11ca93b329061355c4806244a04b62b37a20dac28205a"
+      }
+    ]
+  },
+  "firebolt": {
+    "global_rows": 200000000,
+    "shards": [
+      {
+        "first": 2000001,
+        "last": 2184728,
+        "rows": 9999833,
+        "sha256": "167a0930bc98d4c93db9dab0c52732eb663a394356dd7025fc0ca162a97126c4"
+      },
+      {
+        "first": 2184729,
+        "last": 2370269,
+        "rows": 9999992,
+        "sha256": "72707b833f5aa02386f4266b05783f46b2a3ee17c6b5840c0b3da1414631b88f"
+      },
+      {
+        "first": 2370270,
+        "last": 2555170,
+        "rows": 9999959,
+        "sha256": "bd48845490e482778a6ff0e4b2f2467d65d4f042b5e331aac501ed25714ab6a7"
+      },
+      {
+        "first": 2555171,
+        "last": 2740588,
+        "rows": 9999982,
+        "sha256": "08ec30b1ee2d300a8436e88c77ef1e8a354a2609b2de6f0741477d1c38ce6fc1"
+      },
+      {
+        "first": 2740589,
+        "last": 2926286,
+        "rows": 9999864,
+        "sha256": "f2a76e4db83334b8ba3fe73c1c4eae2f0170644179c9ca2f0066e8b50ff5fcbc"
+      },
+      {
+        "first": 2926287,
+        "last": 3111094,
+        "rows": 9999622,
+        "sha256": "4e9d4d53ff6f06a506e57906dcdc4b786a3e7e050b6dbf32a8b4276510d65cf3"
+      },
+      {
+        "first": 3111095,
+        "last": 3296626,
+        "rows": 9999968,
+        "sha256": "f730f25af020c58ceaa97381391a0b605847c97375793fa9d1ff71ab96ef3df0"
+      },
+      {
+        "first": 3296627,
+        "last": 3481842,
+        "rows": 9999901,
+        "sha256": "8b875a86695458c09e9762a19b4f300865f531e23776f6b1a4a05d20aff3f655"
+      },
+      {
+        "first": 3481843,
+        "last": 3666608,
+        "rows": 9999977,
+        "sha256": "599711b6d37a9664d504d66f6d12f8fcbd1acb5bf8a54182067f83ad1390a00c"
+      },
+      {
+        "first": 3666609,
+        "last": 3852152,
+        "rows": 9999966,
+        "sha256": "b9ebedf4390814b57f1e35dd44249ddb6266ca35132fdbe2d9ec4f7d899eec23"
+      },
+      {
+        "first": 3852153,
+        "last": 4037107,
+        "rows": 9999941,
+        "sha256": "af77024dee8e9cc5e9b07293f73a9b0ec9b6c6a5260b30e7871fb38c7fcfa82c"
+      },
+      {
+        "first": 4037108,
+        "last": 4221670,
+        "rows": 9999899,
+        "sha256": "05077658f964386c50badbe2fe0aa4cf6c1a0f1d878e1dbab1996b217e731e7a"
+      },
+      {
+        "first": 4221671,
+        "last": 4406323,
+        "rows": 9999997,
+        "sha256": "ea5bb18ec98c6de2323b2d3ed263cbfbce2d809bc4d837183748539baa03f8f9"
+      },
+      {
+        "first": 4406324,
+        "last": 4590308,
+        "rows": 9999948,
+        "sha256": "32b55f3f4467c26d20f4d4358d1c70e1d6ed214dfa9fd75b91ba86460dfbf8ee"
+      },
+      {
+        "first": 4590309,
+        "last": 4775542,
+        "rows": 9999973,
+        "sha256": "3dc03389e7270f2e6b4b800ec09470b4ae7a4826d3132f0d9b533a6afa06d23a"
+      },
+      {
+        "first": 4775543,
+        "last": 4959702,
+        "rows": 9999877,
+        "sha256": "e1b7111f5705d9c696b9f0998a19da538ae1d418bb13108f497f3897443926c0"
+      },
+      {
+        "first": 4959703,
+        "last": 5145991,
+        "rows": 9999979,
+        "sha256": "1c4111233942c3cf5b1613862b9f468af9bfa7807db086e5fe00d718902d3cb8"
+      },
+      {
+        "first": 5145992,
+        "last": 5331551,
+        "rows": 9999979,
+        "sha256": "198d8b47fd048afa990dcab8d41c9c33e2725bbf8e1cd4844a9aa2746018f00b"
+      },
+      {
+        "first": 5331552,
+        "last": 5516210,
+        "rows": 9999999,
+        "sha256": "b75b73dfddaf31f5d8c242f35db9671644428cfa9a64a01405e3d7c60cbd028b"
+      },
+      {
+        "first": 5516211,
+        "last": 5701837,
+        "rows": 9999936,
+        "sha256": "a94af0cc6d902cec1ed57db0f007e4cfc524caf5106dfa6ad364662b21c8d394"
+      },
+      {
+        "first": 5701838,
+        "last": 5701853,
+        "rows": 1408,
+        "sha256": "2a92ba957a95714bccc11ca93b329061355c4806244a04b62b37a20dac28205a"
+      }
+    ]
+  }
+}
