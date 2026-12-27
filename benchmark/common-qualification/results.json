@@ -1,0 +1,115 @@
+{
+  "cases": {
+    "A_first_32": [
+      1834,
+      146,
+      56
+    ],
+    "B": [
+      12042,
+      906,
+      253
+    ],
+    "C": [
+      809
+    ],
+    "D": [
+      200,
+      63
+    ]
+  },
+  "clickhouse": {
+    "deployment": "local",
+    "exact": 4,
+    "ordered_sha256": "6dc88918ae11af73fe1eb47afaee7dd8a5804306d56fd38a5ed2781346138fb3",
+    "results": {
+      "A_first_32": [
+        1834,
+        146,
+        56
+      ],
+      "B": [
+        12042,
+        906,
+        253
+      ],
+      "C": [
+        809
+      ],
+      "D": [
+        200,
+        63
+      ]
+    },
+    "version": "26.8.61.11"
+  },
+  "firebolt": {
+    "deployment": "local",
+    "exact": 4,
+    "ordered_sha256": "6dc88918ae11af73fe1eb47afaee7dd8a5804306d56fd38a5ed2781346138fb3",
+    "results": {
+      "A_first_32": [
+        1834,
+        146,
+        56
+      ],
+      "B": [
+        12042,
+        906,
+        253
+      ],
+      "C": [
+        809
+      ],
+      "D": [
+        200,
+        63
+      ]
+    },
+    "version": "5.0.0 (build 5.0.0-pre.0.20261221081559.ca4f4c838e02)"
+  },
+  "fixture": {
+    "canonical_sha256": "6dc88918ae11af73fe1eb47afaee7dd8a5804306d56fd38a5ed2781346138fb3",
+    "events": 13201,
+    "parent_shard_sha256": "167a0930bc98d4c93db9dab0c52732eb663a394356dd7025fc0ca162a97126c4",
+    "sessions": 200
+  },
+  "keewano": {
+    "accepted": 13201,
+    "deployment": "hosted",
+    "duplicates": 0,
+    "ingest_requests": 13,
+    "ordered_sha256": "6dc88918ae11af73fe1eb47afaee7dd8a5804306d56fd38a5ed2781346138fb3",
+    "readback_exact": true,
+    "readback_rows": 13201,
+    "rejected": 0,
+    "stop_stage": null,
+    "tasks_exact": true,
+    "tasks_observed": {
+      "A_first_32": [
+        1834,
+        146,
+        56
+      ],
+      "B": [
+        12042,
+        906,
+        253
+      ],
+      "C": [
+        809
+      ],
+      "D": [
+        200,
+        63
+      ]
+    },
+    "transport_probe": {
+      "accepted": 6,
+      "initial_read_visible": 0,
+      "later_read_exact_ordered": 6
+    },
+    "version": null
+  },
+  "timed": false
+}
