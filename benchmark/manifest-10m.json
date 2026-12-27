@@ -1,0 +1,18 @@
+{
+  "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+  "bytes": 291047081,
+  "counts": {
+    "carts": 698469,
+    "clicks": 9122563,
+    "orders": 178968
+  },
+  "first_possible_utc_second": 1790812800,
+  "first_session_id": 2000001,
+  "format": "ASCII CSV, LF",
+  "last_session_id": 2184729,
+  "last_session_truncated": true,
+  "rows": 10000000,
+  "seed": 20261222,
+  "sessions": 184729,
+  "sha256": "29f9e6ec16451ea5b43f881108fc935a6f6d59f68ab4bb416e01b17d1fe471e4"
+}

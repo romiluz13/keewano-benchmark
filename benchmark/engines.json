@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "fixture_schema": ["session", "ts", "pos", "type"],
+  "ordering": ["session", "pos"],
+  "engines": [
+    {"id":"clickhouse","display":"ClickHouse","deployment":"isolated_local","published_runs":[10000000,200000000],"adapter":"local_http","docs":"https://clickhouse.com/docs/concepts/features/connect-to-clickhouse/protocols/http"},
+    {"id":"firebolt","display":"Firebolt Core","deployment":"isolated_local","published_runs":[10000000,200000000],"adapter":"local_http","docs":"https://docs.firebolt.io/self-managed/connecting-over-http"},
+    {"id":"keewano","display":"Keewano","deployment":"hosted","published_runs":[],"adapter":"query_jobs_pending_qualification","docs":"https://docs.keewano.com/keewano-api/query-jobs"}
+  ],
+  "workload_families":["A","B","C","D"],
+  "cell_states":["COMPLETE","DEADLINE_CAPPED","STOPPED","NOT_DISPATCHED","NOT_RUN"]
+}

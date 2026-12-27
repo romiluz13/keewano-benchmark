@@ -1,0 +1,4 @@
+Technology,Deployment,Canonical readback,Task result,Performance
+ClickHouse,Isolated local,"Match: 13,201 / 13,201 rows",4 / 4 exact,Not timed
+Firebolt Core,Isolated local,"Match: 13,201 / 13,201 rows",4 / 4 exact,Not timed
+Keewano,Hosted service,"Match: 13,201 / 13,201 rows",4 / 4 exact,Not timed

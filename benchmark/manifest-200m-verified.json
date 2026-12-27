@@ -1,0 +1,659 @@
+{
+  "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+  "counts": {
+    "carts": 13958250,
+    "clicks": 182473814,
+    "orders": 3567936
+  },
+  "ordered_shard_count": 21,
+  "ordered_shard_list_sha256": "122b0c4ca88cb4774a760b0d0490a2e0b289599bd41a2a93ad8a7c8cec9e63f9",
+  "ordered_shards": [
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291042196,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999833,
+        "sessions": 184728,
+        "sha256": "167a0930bc98d4c93db9dab0c52732eb663a394356dd7025fc0ca162a97126c4"
+      },
+      "counts": {
+        "carts": 698454,
+        "clicks": 9122420,
+        "orders": 178959
+      },
+      "cumulative_rows": 9999833,
+      "firebolt_readback": {
+        "rows": 9999833,
+        "sessions": 184728,
+        "sha256": "167a0930bc98d4c93db9dab0c52732eb663a394356dd7025fc0ca162a97126c4"
+      },
+      "first_session_id": 2000001,
+      "index": 0,
+      "last_session_id": 2184728,
+      "last_session_truncated": false,
+      "rows": 9999833,
+      "seed": 20261222,
+      "sessions": 184728,
+      "sha256": "167a0930bc98d4c93db9dab0c52732eb663a394356dd7025fc0ca162a97126c4",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291057291,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999992,
+        "sessions": 185541,
+        "sha256": "72707b833f5aa02386f4266b05783f46b2a3ee17c6b5840c0b3da1414631b88f"
+      },
+      "counts": {
+        "carts": 698675,
+        "clicks": 9123416,
+        "orders": 177901
+      },
+      "cumulative_rows": 19999825,
+      "firebolt_readback": {
+        "rows": 9999992,
+        "sessions": 185541,
+        "sha256": "72707b833f5aa02386f4266b05783f46b2a3ee17c6b5840c0b3da1414631b88f"
+      },
+      "first_session_id": 2184729,
+      "index": 1,
+      "last_session_id": 2370269,
+      "last_session_truncated": false,
+      "rows": 9999992,
+      "seed": 20261222,
+      "sessions": 185541,
+      "sha256": "72707b833f5aa02386f4266b05783f46b2a3ee17c6b5840c0b3da1414631b88f",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291061488,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999959,
+        "sessions": 184901,
+        "sha256": "bd48845490e482778a6ff0e4b2f2467d65d4f042b5e331aac501ed25714ab6a7"
+      },
+      "counts": {
+        "carts": 696748,
+        "clicks": 9124723,
+        "orders": 178488
+      },
+      "cumulative_rows": 29999784,
+      "firebolt_readback": {
+        "rows": 9999959,
+        "sessions": 184901,
+        "sha256": "bd48845490e482778a6ff0e4b2f2467d65d4f042b5e331aac501ed25714ab6a7"
+      },
+      "first_session_id": 2370270,
+      "index": 2,
+      "last_session_id": 2555170,
+      "last_session_truncated": false,
+      "rows": 9999959,
+      "seed": 20261222,
+      "sessions": 184901,
+      "sha256": "bd48845490e482778a6ff0e4b2f2467d65d4f042b5e331aac501ed25714ab6a7",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291057839,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999982,
+        "sessions": 185418,
+        "sha256": "08ec30b1ee2d300a8436e88c77ef1e8a354a2609b2de6f0741477d1c38ce6fc1"
+      },
+      "counts": {
+        "carts": 697449,
+        "clicks": 9124094,
+        "orders": 178439
+      },
+      "cumulative_rows": 39999766,
+      "firebolt_readback": {
+        "rows": 9999982,
+        "sessions": 185418,
+        "sha256": "08ec30b1ee2d300a8436e88c77ef1e8a354a2609b2de6f0741477d1c38ce6fc1"
+      },
+      "first_session_id": 2555171,
+      "index": 3,
+      "last_session_id": 2740588,
+      "last_session_truncated": false,
+      "rows": 9999982,
+      "seed": 20261222,
+      "sessions": 185418,
+      "sha256": "08ec30b1ee2d300a8436e88c77ef1e8a354a2609b2de6f0741477d1c38ce6fc1",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291037490,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999864,
+        "sessions": 185698,
+        "sha256": "f2a76e4db83334b8ba3fe73c1c4eae2f0170644179c9ca2f0066e8b50ff5fcbc"
+      },
+      "counts": {
+        "carts": 698027,
+        "clicks": 9121968,
+        "orders": 179869
+      },
+      "cumulative_rows": 49999630,
+      "firebolt_readback": {
+        "rows": 9999864,
+        "sessions": 185698,
+        "sha256": "f2a76e4db83334b8ba3fe73c1c4eae2f0170644179c9ca2f0066e8b50ff5fcbc"
+      },
+      "first_session_id": 2740589,
+      "index": 4,
+      "last_session_id": 2926286,
+      "last_session_truncated": false,
+      "rows": 9999864,
+      "seed": 20261222,
+      "sessions": 185698,
+      "sha256": "f2a76e4db83334b8ba3fe73c1c4eae2f0170644179c9ca2f0066e8b50ff5fcbc",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291055375,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999622,
+        "sessions": 184808,
+        "sha256": "4e9d4d53ff6f06a506e57906dcdc4b786a3e7e050b6dbf32a8b4276510d65cf3"
+      },
+      "counts": {
+        "carts": 699106,
+        "clicks": 9121295,
+        "orders": 179221
+      },
+      "cumulative_rows": 59999252,
+      "firebolt_readback": {
+        "rows": 9999622,
+        "sessions": 184808,
+        "sha256": "4e9d4d53ff6f06a506e57906dcdc4b786a3e7e050b6dbf32a8b4276510d65cf3"
+      },
+      "first_session_id": 2926287,
+      "index": 5,
+      "last_session_id": 3111094,
+      "last_session_truncated": false,
+      "rows": 9999622,
+      "seed": 20261222,
+      "sessions": 184808,
+      "sha256": "4e9d4d53ff6f06a506e57906dcdc4b786a3e7e050b6dbf32a8b4276510d65cf3",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291026374,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999968,
+        "sessions": 185532,
+        "sha256": "f730f25af020c58ceaa97381391a0b605847c97375793fa9d1ff71ab96ef3df0"
+      },
+      "counts": {
+        "carts": 697763,
+        "clicks": 9123841,
+        "orders": 178364
+      },
+      "cumulative_rows": 69999220,
+      "firebolt_readback": {
+        "rows": 9999968,
+        "sessions": 185532,
+        "sha256": "f730f25af020c58ceaa97381391a0b605847c97375793fa9d1ff71ab96ef3df0"
+      },
+      "first_session_id": 3111095,
+      "index": 6,
+      "last_session_id": 3296626,
+      "last_session_truncated": false,
+      "rows": 9999968,
+      "seed": 20261222,
+      "sessions": 185532,
+      "sha256": "f730f25af020c58ceaa97381391a0b605847c97375793fa9d1ff71ab96ef3df0",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291053769,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999901,
+        "sessions": 185216,
+        "sha256": "8b875a86695458c09e9762a19b4f300865f531e23776f6b1a4a05d20aff3f655"
+      },
+      "counts": {
+        "carts": 697394,
+        "clicks": 9124331,
+        "orders": 178176
+      },
+      "cumulative_rows": 79999121,
+      "firebolt_readback": {
+        "rows": 9999901,
+        "sessions": 185216,
+        "sha256": "8b875a86695458c09e9762a19b4f300865f531e23776f6b1a4a05d20aff3f655"
+      },
+      "first_session_id": 3296627,
+      "index": 7,
+      "last_session_id": 3481842,
+      "last_session_truncated": false,
+      "rows": 9999901,
+      "seed": 20261222,
+      "sessions": 185216,
+      "sha256": "8b875a86695458c09e9762a19b4f300865f531e23776f6b1a4a05d20aff3f655",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291072684,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999977,
+        "sessions": 184766,
+        "sha256": "599711b6d37a9664d504d66f6d12f8fcbd1acb5bf8a54182067f83ad1390a00c"
+      },
+      "counts": {
+        "carts": 699142,
+        "clicks": 9122739,
+        "orders": 178096
+      },
+      "cumulative_rows": 89999098,
+      "firebolt_readback": {
+        "rows": 9999977,
+        "sessions": 184766,
+        "sha256": "599711b6d37a9664d504d66f6d12f8fcbd1acb5bf8a54182067f83ad1390a00c"
+      },
+      "first_session_id": 3481843,
+      "index": 8,
+      "last_session_id": 3666608,
+      "last_session_truncated": false,
+      "rows": 9999977,
+      "seed": 20261222,
+      "sessions": 184766,
+      "sha256": "599711b6d37a9664d504d66f6d12f8fcbd1acb5bf8a54182067f83ad1390a00c",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291036150,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999966,
+        "sessions": 185544,
+        "sha256": "b9ebedf4390814b57f1e35dd44249ddb6266ca35132fdbe2d9ec4f7d899eec23"
+      },
+      "counts": {
+        "carts": 696965,
+        "clicks": 9125351,
+        "orders": 177650
+      },
+      "cumulative_rows": 99999064,
+      "firebolt_readback": {
+        "rows": 9999966,
+        "sessions": 185544,
+        "sha256": "b9ebedf4390814b57f1e35dd44249ddb6266ca35132fdbe2d9ec4f7d899eec23"
+      },
+      "first_session_id": 3666609,
+      "index": 9,
+      "last_session_id": 3852152,
+      "last_session_truncated": false,
+      "rows": 9999966,
+      "seed": 20261222,
+      "sessions": 185544,
+      "sha256": "b9ebedf4390814b57f1e35dd44249ddb6266ca35132fdbe2d9ec4f7d899eec23",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291053769,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999941,
+        "sessions": 184955,
+        "sha256": "af77024dee8e9cc5e9b07293f73a9b0ec9b6c6a5260b30e7871fb38c7fcfa82c"
+      },
+      "counts": {
+        "carts": 698822,
+        "clicks": 9121963,
+        "orders": 179156
+      },
+      "cumulative_rows": 109999005,
+      "firebolt_readback": {
+        "rows": 9999941,
+        "sessions": 184955,
+        "sha256": "af77024dee8e9cc5e9b07293f73a9b0ec9b6c6a5260b30e7871fb38c7fcfa82c"
+      },
+      "first_session_id": 3852153,
+      "index": 10,
+      "last_session_id": 4037107,
+      "last_session_truncated": false,
+      "rows": 9999941,
+      "seed": 20261222,
+      "sessions": 184955,
+      "sha256": "af77024dee8e9cc5e9b07293f73a9b0ec9b6c6a5260b30e7871fb38c7fcfa82c",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291058310,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999899,
+        "sessions": 184563,
+        "sha256": "05077658f964386c50badbe2fe0aa4cf6c1a0f1d878e1dbab1996b217e731e7a"
+      },
+      "counts": {
+        "carts": 697752,
+        "clicks": 9124206,
+        "orders": 177941
+      },
+      "cumulative_rows": 119998904,
+      "firebolt_readback": {
+        "rows": 9999899,
+        "sessions": 184563,
+        "sha256": "05077658f964386c50badbe2fe0aa4cf6c1a0f1d878e1dbab1996b217e731e7a"
+      },
+      "first_session_id": 4037108,
+      "index": 11,
+      "last_session_id": 4221670,
+      "last_session_truncated": false,
+      "rows": 9999899,
+      "seed": 20261222,
+      "sessions": 184563,
+      "sha256": "05077658f964386c50badbe2fe0aa4cf6c1a0f1d878e1dbab1996b217e731e7a",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291052491,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999997,
+        "sessions": 184653,
+        "sha256": "ea5bb18ec98c6de2323b2d3ed263cbfbce2d809bc4d837183748539baa03f8f9"
+      },
+      "counts": {
+        "carts": 698481,
+        "clicks": 9123314,
+        "orders": 178202
+      },
+      "cumulative_rows": 129998901,
+      "firebolt_readback": {
+        "rows": 9999997,
+        "sessions": 184653,
+        "sha256": "ea5bb18ec98c6de2323b2d3ed263cbfbce2d809bc4d837183748539baa03f8f9"
+      },
+      "first_session_id": 4221671,
+      "index": 12,
+      "last_session_id": 4406323,
+      "last_session_truncated": false,
+      "rows": 9999997,
+      "seed": 20261222,
+      "sessions": 184653,
+      "sha256": "ea5bb18ec98c6de2323b2d3ed263cbfbce2d809bc4d837183748539baa03f8f9",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291073885,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999948,
+        "sessions": 183985,
+        "sha256": "32b55f3f4467c26d20f4d4358d1c70e1d6ed214dfa9fd75b91ba86460dfbf8ee"
+      },
+      "counts": {
+        "carts": 697526,
+        "clicks": 9124060,
+        "orders": 178362
+      },
+      "cumulative_rows": 139998849,
+      "firebolt_readback": {
+        "rows": 9999948,
+        "sessions": 183985,
+        "sha256": "32b55f3f4467c26d20f4d4358d1c70e1d6ed214dfa9fd75b91ba86460dfbf8ee"
+      },
+      "first_session_id": 4406324,
+      "index": 13,
+      "last_session_id": 4590308,
+      "last_session_truncated": false,
+      "rows": 9999948,
+      "seed": 20261222,
+      "sessions": 183985,
+      "sha256": "32b55f3f4467c26d20f4d4358d1c70e1d6ed214dfa9fd75b91ba86460dfbf8ee",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291050824,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999973,
+        "sessions": 185234,
+        "sha256": "3dc03389e7270f2e6b4b800ec09470b4ae7a4826d3132f0d9b533a6afa06d23a"
+      },
+      "counts": {
+        "carts": 697650,
+        "clicks": 9124835,
+        "orders": 177488
+      },
+      "cumulative_rows": 149998822,
+      "firebolt_readback": {
+        "rows": 9999973,
+        "sessions": 185234,
+        "sha256": "3dc03389e7270f2e6b4b800ec09470b4ae7a4826d3132f0d9b533a6afa06d23a"
+      },
+      "first_session_id": 4590309,
+      "index": 14,
+      "last_session_id": 4775542,
+      "last_session_truncated": false,
+      "rows": 9999973,
+      "seed": 20261222,
+      "sessions": 185234,
+      "sha256": "3dc03389e7270f2e6b4b800ec09470b4ae7a4826d3132f0d9b533a6afa06d23a",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291078713,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999877,
+        "sessions": 184160,
+        "sha256": "e1b7111f5705d9c696b9f0998a19da538ae1d418bb13108f497f3897443926c0"
+      },
+      "counts": {
+        "carts": 698745,
+        "clicks": 9123121,
+        "orders": 178011
+      },
+      "cumulative_rows": 159998699,
+      "firebolt_readback": {
+        "rows": 9999877,
+        "sessions": 184160,
+        "sha256": "e1b7111f5705d9c696b9f0998a19da538ae1d418bb13108f497f3897443926c0"
+      },
+      "first_session_id": 4775543,
+      "index": 15,
+      "last_session_id": 4959702,
+      "last_session_truncated": false,
+      "rows": 9999877,
+      "seed": 20261222,
+      "sessions": 184160,
+      "sha256": "e1b7111f5705d9c696b9f0998a19da538ae1d418bb13108f497f3897443926c0",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291032769,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999979,
+        "sessions": 186289,
+        "sha256": "1c4111233942c3cf5b1613862b9f468af9bfa7807db086e5fe00d718902d3cb8"
+      },
+      "counts": {
+        "carts": 697489,
+        "clicks": 9124403,
+        "orders": 178087
+      },
+      "cumulative_rows": 169998678,
+      "firebolt_readback": {
+        "rows": 9999979,
+        "sessions": 186289,
+        "sha256": "1c4111233942c3cf5b1613862b9f468af9bfa7807db086e5fe00d718902d3cb8"
+      },
+      "first_session_id": 4959703,
+      "index": 16,
+      "last_session_id": 5145991,
+      "last_session_truncated": false,
+      "rows": 9999979,
+      "seed": 20261222,
+      "sessions": 186289,
+      "sha256": "1c4111233942c3cf5b1613862b9f468af9bfa7807db086e5fe00d718902d3cb8",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291049194,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999979,
+        "sessions": 185560,
+        "sha256": "198d8b47fd048afa990dcab8d41c9c33e2725bbf8e1cd4844a9aa2746018f00b"
+      },
+      "counts": {
+        "carts": 697642,
+        "clicks": 9123419,
+        "orders": 178918
+      },
+      "cumulative_rows": 179998657,
+      "firebolt_readback": {
+        "rows": 9999979,
+        "sessions": 185560,
+        "sha256": "198d8b47fd048afa990dcab8d41c9c33e2725bbf8e1cd4844a9aa2746018f00b"
+      },
+      "first_session_id": 5145992,
+      "index": 17,
+      "last_session_id": 5331551,
+      "last_session_truncated": false,
+      "rows": 9999979,
+      "seed": 20261222,
+      "sessions": 185560,
+      "sha256": "198d8b47fd048afa990dcab8d41c9c33e2725bbf8e1cd4844a9aa2746018f00b",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291057918,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999999,
+        "sessions": 184659,
+        "sha256": "b75b73dfddaf31f5d8c242f35db9671644428cfa9a64a01405e3d7c60cbd028b"
+      },
+      "counts": {
+        "carts": 698739,
+        "clicks": 9122734,
+        "orders": 178526
+      },
+      "cumulative_rows": 189998656,
+      "firebolt_readback": {
+        "rows": 9999999,
+        "sessions": 184659,
+        "sha256": "b75b73dfddaf31f5d8c242f35db9671644428cfa9a64a01405e3d7c60cbd028b"
+      },
+      "first_session_id": 5331552,
+      "index": 18,
+      "last_session_id": 5516210,
+      "last_session_truncated": false,
+      "rows": 9999999,
+      "seed": 20261222,
+      "sessions": 184659,
+      "sha256": "b75b73dfddaf31f5d8c242f35db9671644428cfa9a64a01405e3d7c60cbd028b",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 291046067,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 9999936,
+        "sessions": 185627,
+        "sha256": "a94af0cc6d902cec1ed57db0f007e4cfc524caf5106dfa6ad364662b21c8d394"
+      },
+      "counts": {
+        "carts": 695582,
+        "clicks": 9126308,
+        "orders": 178046
+      },
+      "cumulative_rows": 199998592,
+      "firebolt_readback": {
+        "rows": 9999936,
+        "sessions": 185627,
+        "sha256": "a94af0cc6d902cec1ed57db0f007e4cfc524caf5106dfa6ad364662b21c8d394"
+      },
+      "first_session_id": 5516211,
+      "index": 19,
+      "last_session_id": 5701837,
+      "last_session_truncated": false,
+      "rows": 9999936,
+      "seed": 20261222,
+      "sessions": 185627,
+      "sha256": "a94af0cc6d902cec1ed57db0f007e4cfc524caf5106dfa6ad364662b21c8d394",
+      "target_rows": 200000000
+    },
+    {
+      "aggregates_sha256": "64e6ed806d4e080f1ed71b7a326e39d065f2344344074ad49bdabaa117c54739",
+      "bytes": 41326,
+      "cap_rows": 10000000,
+      "clickhouse_readback": {
+        "rows": 1408,
+        "sessions": 16,
+        "sha256": "2a92ba957a95714bccc11ca93b329061355c4806244a04b62b37a20dac28205a"
+      },
+      "counts": {
+        "carts": 99,
+        "clicks": 1273,
+        "orders": 36
+      },
+      "cumulative_rows": 200000000,
+      "firebolt_readback": {
+        "rows": 1408,
+        "sessions": 16,
+        "sha256": "2a92ba957a95714bccc11ca93b329061355c4806244a04b62b37a20dac28205a"
+      },
+      "first_session_id": 5701838,
+      "index": 20,
+      "last_session_id": 5701853,
+      "last_session_truncated": true,
+      "rows": 1408,
+      "seed": 20261222,
+      "sessions": 16,
+      "sha256": "2a92ba957a95714bccc11ca93b329061355c4806244a04b62b37a20dac28205a",
+      "target_rows": 200000000
+    }
+  ],
+  "seed": 20261222,
+  "status": "complete",
+  "target_rows": 200000000,
+  "verified_engine_totals": {
+    "ch": {
+      "first_session": 2000001,
+      "last_session": 5701853,
+      "row_count": 200000000
+    },
+    "fb": {
+      "first_session": 2000001,
+      "last_session": 5701853,
+      "row_count": 200000000
+    }
+  },
+  "verified_rows": 200000000,
+  "verified_sessions": 3701853
+}
